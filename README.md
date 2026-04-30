@@ -1,2 +1,2 @@
 # ananasman.github.io
-about me and portofilio
+about me and my portofilio
